@@ -1,0 +1,29 @@
+{
+    "xgboost_adult_none": {
+        "model__subsample": 1.0,
+        "model__n_estimators": 200,
+        "model__max_depth": 4,
+        "model__learning_rate": 0.1,
+        "model__colsample_bytree": 0.8
+    },
+    "xgboost_adult_smotenc": {
+        "model__subsample": 1.0,
+        "model__n_estimators": 200,
+        "model__max_depth": 4,
+        "model__learning_rate": 0.1,
+        "model__colsample_bytree": 0.8
+    },
+    "random_forest_adult_none": {
+        "model__max_depth": 10,
+        "model__min_samples_split": 2,
+        "model__n_estimators": 200
+    },
+    "mlp_adult_none": {
+        "model__learning_rate_init": 0.001,
+        "model__hidden_layer_sizes": [
+            64
+        ],
+        "model__alpha": 0.01,
+        "model__activation": "relu"
+    }
+}
