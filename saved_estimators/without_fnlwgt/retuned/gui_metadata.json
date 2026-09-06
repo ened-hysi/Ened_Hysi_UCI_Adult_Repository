@@ -1,0 +1,8 @@
+{
+    "model_name": "XGBoost",
+    "strategy": "Without SMOTENC",
+    "model_path": "saved_estimators/without_fnlwgt/retuned/xgboost_adult_none.joblib",
+    "gui_threshold": 0.41000000000000003,
+    "score_method": "predict_proba",
+    "uses_fnlwgt": false
+}
